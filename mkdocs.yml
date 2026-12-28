@@ -1,0 +1,90 @@
+# ============================================================
+# PORTFOLIO CONFIGURATION
+# This file is in the YAML format and is very sensitive to 
+# spaces. Ensure to match the indentation level and spacing
+# of new items with existing ones
+
+# Edit all lines marked [YOUR ...] to customize your site
+# ============================================================
+
+site_name: "Mohamed Yousuf | Water & Climate Portfolio"
+site_description: "Portfolio of Mohamed Yousuf: hydroclimatology, climate data analysis and geospatial modeling"
+site_author: "Mohamed Yousuf"
+site_url: "https://mo-yousuf.github.io/"
+
+theme:
+  name: material
+  custom_dir: overrides
+  # Icon used as both the site logo (header) and browser favicon.
+  # Browse icons at https://squidfunk.github.io/mkdocs-material/reference/icons-emojis/
+  # and replace "material/earth" with any "material/..." icon name you prefer.
+  icon:
+    logo: material/water
+  palette:
+    # Colors are defined in docs/assets/css/extra.css (section "COLORS").
+    - scheme: slate              # Dark mode (shown first)
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default            # Light mode
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.tabs            # Top-level nav items shown as horizontal tabs
+    - navigation.top             # Back-to-top button when scrolling up
+    - content.code.copy          # Copy button on all code blocks
+  font:
+    text: Source Sans 3
+    code: Roboto Mono
+
+extra_css:
+  - assets/css/extra.css
+
+markdown_extensions:
+  - md_in_html        # Allows Markdown inside HTML blocks (used for project cards)
+  - attr_list         # Allows adding CSS classes to elements: ![img](url){ .class }
+  - admonition        # Note/warning/tip boxes
+  - pymdownx.details  # Collapsible admonition blocks
+  - pymdownx.superfences
+  - tables
+  - pymdownx.emoji:   # Renders :material-icon: and :fontawesome-brands-icon: inline icons
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+copyright: "Copyright &copy; Mohamed Yousuf"
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Mo-Yousuf
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/mohamed-yousuf-7534b1188
+    - icon: material/email
+      link: mailto:eng.mohd.yusuf@gmail.com
+
+
+plugins:
+  - search
+  - meta
+  - mkdocs-jupyter
+
+nav:
+  - Home: index.md
+  - Projects:
+    - "All Projects": projects/index.md
+    - "Usable Groundwater Potential of Somaliland": projects/groundwater-potential-somaliland.md
+    - "Flood Watch on the Juba and Shabelle": projects/juba-shabelle-flood-watch.md
+    - "Qoolbulale Haffir Siting": projects/qoolbulale-haffir-siting.md
+    - "Darar Weyne Sand Dam": projects/darar-weyne-sand-dam.md
+    - "Daalo Forest Wildfire, 2025": projects/daalo-wildfire-2025.md
+    - "Drought Forecasting with Deep Learning": projects/drought-forecast-thesis.md
+    - "Temperature in Somaliland": projects/somaliland-temperature.md
+    # Add new project pages here: - "Your Project Title": projects/your-project-name.md
+  - Publications: publications.md
+  - Experience: experience.md
+  - Contact: contact.md

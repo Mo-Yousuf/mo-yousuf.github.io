@@ -1,0 +1,463 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=PT+Serif:wght@400;700&display=swap');
+
+/* ============ COLORS: edit here to change the whole site ============ */
+:root {
+  --pf-gold: #b3936b;
+  --pf-ink: #111a21;
+  --pf-hero: linear-gradient(180deg, #4d5f6d 0%, #394958 45%, #212e37 100%);
+}
+
+[data-md-color-primary="custom"] {
+  --md-primary-fg-color: #111a21;
+  --md-primary-fg-color--light: #394958;
+  --md-primary-fg-color--dark: #0b1116;
+  --md-primary-bg-color: #e6eaf0;
+  --md-primary-bg-color--light: #b3b7be;
+}
+
+/* Dark mode */
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #212e37;
+  --md-default-fg-color: #e6eaf0;
+  --md-default-fg-color--light: #b3bdc8;
+  --md-default-fg-color--lighter: #7d8b98;
+  --md-default-fg-color--lightest: #465663;
+  --md-typeset-color: #dde3ea;
+  --md-typeset-a-color: #d3b58c;
+  --md-accent-fg-color: #ecd3ae;
+  --md-code-bg-color: #17222a;
+  --md-code-fg-color: #c5d4e6;
+  --md-footer-bg-color: #111a21;
+  --md-footer-bg-color--dark: #0b1116;
+  --pf-card: #2c3b46;
+  --pf-line: #566673;
+}
+
+/* Light mode */
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #f5f7f9;
+  --md-typeset-color: #212e37;
+  --md-typeset-a-color: #7a5a2e;
+  --md-accent-fg-color: #5c421e;
+  --md-footer-bg-color: #111a21;
+  --md-footer-bg-color--dark: #0b1116;
+  --pf-card: #ffffff;
+  --pf-line: #b3b7be;
+}
+
+/* Headings, divider lines and labels */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-family: 'PT Serif', Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--md-typeset-color);
+}
+
+.md-typeset hr {
+  position: relative;
+  overflow: visible;
+  border-bottom: 1px solid var(--pf-line);
+}
+
+/* Gold diamond, only on full-width dividers (not inside cards) */
+.md-content__inner > hr::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -4px;
+  width: 9px;
+  height: 9px;
+  background: var(--pf-gold);
+  box-shadow: 0 0 0 6px var(--md-default-bg-color);
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.md-tabs__link {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.md-typeset .md-button {
+  border: 1px solid var(--pf-gold);
+  border-radius: 3px;
+  color: var(--md-typeset-color);
+}
+
+.md-typeset .md-button--primary,
+.md-typeset .md-button:hover,
+.md-typeset .md-button:focus {
+  background-color: var(--pf-gold);
+  border-color: var(--pf-gold);
+  color: var(--pf-ink);
+}
+
+/* The banner stays dark in both modes, so its text is always light */
+.md-typeset .hero,
+.md-typeset .hero h1 {
+  color: #eef1f5;
+}
+
+.hero .profile-photo {
+  border: 2px solid var(--pf-gold);
+}
+
+/* Hide the empty header row of the Contact table */
+.md-typeset thead:not(:has(th:not(:empty))) {
+  display: none;
+}
+
+/* ============ TEMPLATE STYLES ============ */
+/* Profile photo on the Home page */
+.profile-photo {
+  border-radius: 50%;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 0.75rem auto;
+}
+
+/* Hero section on the Home page */
+.hero {
+  text-align: center;
+  padding: 1rem 1rem 1.25rem 1rem;
+  background: var(--pf-hero);
+  border-radius: 8px;
+}
+
+.hero h1 {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.hero p {
+  margin-top: 0;
+  margin-bottom: 0.25rem;
+}
+
+.hero + hr {
+  margin-top: 1.5rem;
+}
+
+/* About Me section on the Home page */
+.about-section {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-image {
+  flex: 0 0 auto;
+}
+
+.about-image img {
+  width: 400px;
+  border-radius: 8px;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .about-section {
+    flex-direction: column;
+  }
+  .about-image img {
+    width: 100%;
+  }
+}
+
+/* Timeline on the Experience page */
+.timeline {
+  padding-left: 1.75rem;
+  border-left: 3px solid var(--pf-line);
+}
+
+.timeline-entry {
+  position: relative;
+  margin-bottom: 1.75rem;
+}
+
+.timeline-entry::before {
+  content: '';
+  position: absolute;
+  left: -2.2rem;
+  top: 0.45rem;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 50%;
+  background-color: var(--pf-gold);
+  border: 2px solid var(--md-default-bg-color);
+}
+
+.timeline-entry h3 {
+  margin-top: 0;
+}
+
+/* Skills grid cards on the Home page */
+.md-typeset .grid.cards > ul > li {
+  background-color: var(--pf-card);
+}
+
+/* Project cards on the Projects gallery page */
+.project-card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  padding: 1rem;
+  background-color: var(--pf-card);
+  transition: box-shadow 0.2s;
+}
+
+.project-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 0.75rem;
+}
+
+.project-card h3 {
+  margin-top: 0.25rem;
+}
+
+/* Projects page: topic links and groups */
+.md-typeset .project-topics a {
+  display: inline-block;
+  margin: 0 0.4rem 0.5rem 0;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--pf-gold);
+  border-radius: 3px;
+  color: var(--md-typeset-color);
+}
+
+.md-typeset .project-topics a:hover {
+  background-color: var(--pf-gold);
+  color: var(--pf-ink);
+}
+
+.topic-icon svg {
+  fill: var(--pf-gold);
+}
+
+.md-typeset .grid.project-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+}
+
+/* ============ HOME PAGE: key numbers and featured projects ============ */
+.key-numbers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+.key-numbers strong {
+  display: block;
+  font-family: 'PT Serif', Georgia, serif;
+  font-size: 1.6rem;
+  line-height: 1.3;
+  color: var(--md-typeset-a-color);
+}
+
+/* ============ INTERACTIVE GROUNDWATER MAP ============ */
+#gw-map {
+  height: 30rem;
+  max-height: 75vh;
+  border: 1px solid var(--pf-line);
+  border-radius: 4px;
+  z-index: 0;
+  background: #d5e8f0;
+}
+
+#gw-map .gw-raster {
+  image-rendering: pixelated;
+}
+
+#gw-map .leaflet-control-layers,
+#gw-map .leaflet-popup-content,
+.gw-legend {
+  font-size: 0.65rem;
+  color: #212e37;
+}
+
+#gw-map .leaflet-control a {
+  color: #1c5d8c;
+}
+
+.gw-legend {
+  padding: 0.4rem 0.6rem;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 4px;
+}
+
+.gw-legend span {
+  display: block;
+  line-height: 1.5;
+}
+
+.gw-legend i {
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.6rem;
+  margin-right: 0.4rem;
+  border: 1px solid #555;
+}
+
+.gw-controls {
+  margin: 0.5rem 0;
+  font-size: 0.7rem;
+}
+
+.gw-controls input {
+  vertical-align: middle;
+  accent-color: var(--pf-gold);
+}
+
+/* ============ FLOOD WATCH: gauge map and chart ============ */
+#fw {
+  --fw-2026: #212e37;
+  --fw-2025: #c0561f;
+  --fw-mean: #257de0;
+  --fw-band: rgba(37, 125, 224, 0.2);
+  --fw-range: rgba(33, 46, 55, 0.1);
+  --fw-mod: #b97f00;
+  --fw-high: #c0561f;
+  --fw-bank: #c42a2b;
+  font-size: 0.7rem;
+}
+
+[data-md-color-scheme="slate"] #fw {
+  --fw-2026: #ffffff;
+  --fw-2025: #d9703a;
+  --fw-mean: #338ced;
+  --fw-band: rgba(51, 140, 237, 0.28);
+  --fw-range: rgba(255, 255, 255, 0.1);
+  --fw-mod: #fbb315;
+  --fw-high: #f18a59;
+  --fw-bank: #eb6263;
+}
+
+.fw-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.fw-buttons button {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--pf-gold);
+  border-radius: 3px;
+  color: var(--md-typeset-color);
+  text-align: left;
+  cursor: pointer;
+}
+
+.fw-buttons small {
+  display: block;
+  opacity: 0.8;
+}
+
+.fw-buttons button[aria-pressed="true"] small {
+  opacity: 1;
+}
+
+.fw-buttons button:hover,
+.fw-buttons button[aria-pressed="true"] {
+  background: var(--pf-gold);
+  color: var(--pf-ink);
+}
+
+.fw-map {
+  height: 15rem;
+  border: 1px solid var(--pf-line);
+  border-radius: 4px;
+  z-index: 0;
+}
+
+#fw .leaflet-tooltip,
+#fw .leaflet-control {
+  font-size: 0.6rem;
+  color: #212e37;
+}
+
+#fw .leaflet-control a {
+  color: #1c5d8c;
+}
+
+.fw-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+  margin-bottom: 0.3rem;
+}
+
+#fw i.line,
+#fw i.band {
+  display: inline-block;
+  width: 1rem;
+  margin-right: 0.35rem;
+  vertical-align: middle;
+}
+
+#fw i.line { height: 0; border-top: 2px solid; }
+#fw i.band { height: 0.6rem; }
+#fw i.k2026 { border-color: var(--fw-2026); }
+#fw i.k2025 { border-color: var(--fw-2025); }
+#fw i.kmean { border-color: var(--fw-mean); }
+#fw i.kp { background: var(--fw-band); }
+#fw i.kr { background: var(--fw-range); }
+
+.fw-plot {
+  position: relative;
+}
+
+.fw-plot svg {
+  display: block;
+  touch-action: pan-y;
+}
+
+.fw-plot text {
+  font-size: 12px;
+  fill: var(--md-default-fg-color--light);
+}
+
+.fw-plot text.lab {
+  fill: var(--md-typeset-color);
+}
+
+.fw-plot .grid { stroke: var(--md-default-fg-color--lightest); }
+.fw-plot .range { fill: var(--fw-range); }
+.fw-plot .pband { fill: var(--fw-band); }
+.fw-plot .ln { fill: none; stroke-width: 2; stroke-linejoin: round; }
+.fw-plot .ln.k2026 { stroke: var(--fw-2026); }
+.fw-plot .ln.k2025 { stroke: var(--fw-2025); }
+.fw-plot .ln.kmean { stroke: var(--fw-mean); }
+.fw-plot .level { stroke-width: 1.5; stroke-dasharray: 6 4; }
+.fw-plot .level.mod { stroke: var(--fw-mod); }
+.fw-plot .level.high { stroke: var(--fw-high); }
+.fw-plot .level.bank { stroke: var(--fw-bank); }
+.fw-plot .last { fill: var(--fw-2026); stroke: var(--md-default-bg-color); stroke-width: 2; }
+.fw-plot .cross { stroke: var(--md-default-fg-color--light); }
+
+.fw-tip {
+  position: absolute;
+  top: 3.6rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--pf-line);
+  border-radius: 4px;
+  background: var(--md-default-bg-color);
+  pointer-events: none;
+  white-space: nowrap;
+}
