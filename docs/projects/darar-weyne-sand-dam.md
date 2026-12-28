@@ -5,7 +5,7 @@ hide:
 
 # How Big a Flood Must the Darar Weyne Sand Dam Pass?
 
-*RUM Consulting Engineers, 2026 · Draft for review*
+*RUM Consulting Engineers, 2026*
 
 An independent flood and water check for a proposed sand dam in Maroodi Jeeh, Somaliland.
 
