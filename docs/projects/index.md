@@ -35,20 +35,6 @@ National temperature maps for 2024, and a warming trend of about 0.25 °C per de
 </div>
 
 <div class="project-card" markdown>
-![Map of the study area within the Douro basin](../assets/images/thesis-cover.png)
-
-### [Drought Forecasting with Deep Learning](drought-forecast-thesis.md)
-
-*MSc thesis, IHE Delft, 2025*
-
-Post-processing of ECMWF extended-range rainfall forecasts with quantile mapping and convolutional neural networks, to support drought risk management in the Douro River Basin, Spain.
-
-`Python` `Xarray` `TensorFlow` `ECMWF`
-
-[View Project](drought-forecast-thesis.md){ .md-button }
-</div>
-
-<div class="project-card" markdown>
 ### Sub-seasonal Water Forecasts for East Africa
 
 *International Water Management Institute (IWMI), 2026*

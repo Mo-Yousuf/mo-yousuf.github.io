@@ -74,15 +74,15 @@ Burned area and severity mapped with Sentinel-2, and compared with other satelli
 </div>
 
 <div class="project-card" markdown>
-![Map of the thesis study area within the Douro basin, Spain](assets/images/thesis-cover.png)
+![District map of air temperature in Somaliland](assets/images/somaliland-temperature-districts-cover.png)
 
-### [Drought Forecasting with Deep Learning](projects/drought-forecast-thesis.md)
+### [Temperature in Somaliland](projects/somaliland-temperature.md)
 
-*MSc thesis, IHE Delft, 2025*
+*Personal project*
 
-Can a neural network improve four-week rainfall forecasts in Spain, and does it beat a simpler statistical method?
+National temperature maps for 2024, and a warming trend of about 0.25 °C per decade in Hargeisa since 2000.
 
-[View Project](projects/drought-forecast-thesis.md){ .md-button }
+[View Project](projects/somaliland-temperature.md){ .md-button }
 </div>
 
 </div>

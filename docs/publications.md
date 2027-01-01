@@ -12,12 +12,6 @@ hide:
 
 ---
 
-## Theses
-
-- Yousuf, M. M. (2025). *Probabilistic Post-Processing of Ensemble Precipitation Forecasts Using Deep Convolutional Neural Networks for Drought Risk Management*. MSc thesis. IHE Delft Institute for Water Education. [Project summary](projects/drought-forecast-thesis.md)
-
----
-
 ## Sector Contributions
 
 - Somaliland National Development Plan III (2022–2026), WASH chapter. Task Team Leader.
