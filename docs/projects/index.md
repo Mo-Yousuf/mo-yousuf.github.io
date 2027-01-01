@@ -80,6 +80,20 @@ Daily water levels at five river gauges, compared with the long-term record and 
 </div>
 
 <div class="project-card" markdown>
+![Land flooded around Beledweyne in November 2023](../assets/images/beledweyne-cover.png)
+
+### [Can Free Data Show Where Beledweyne Will Flood?](beledweyne-flood-hazard.md)
+
+*Personal project, Somalia, 2026*
+
+A flood hazard map built from free global data, and tested against five real floods seen by satellite.
+
+`Sentinel-1` `Sentinel-2` `Earth Engine` `AHP`
+
+[View Project](beledweyne-flood-hazard.md){ .md-button }
+</div>
+
+<div class="project-card" markdown>
 ![Suitability map for a new haffir around Qoolbulale](../assets/images/qoolbulale-cover.png)
 
 ### [Where Should Qoolbulale's Next Haffir Go?](qoolbulale-haffir-siting.md)
