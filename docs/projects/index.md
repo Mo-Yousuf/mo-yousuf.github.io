@@ -158,6 +158,48 @@ Feasibility studies and a baseline water resources assessment across three river
 <div class="grid project-grid" markdown>
 
 <div class="project-card" markdown>
+![Map of paddy rice and cotton fields in the study area](../assets/images/karnataka-cover.png)
+
+### [1. Crop Type Mapping in Karnataka, India](crop-type-mapping-india.md)
+
+*Remote sensing project, Karnataka, 2025*
+
+Seven classes mapped from Sentinel-1 radar and Sentinel-2 images, and compared with IHE Delft's own crop map. First of three linked projects.
+
+`Random Forest` `Earth Engine` `Sentinel-1/2`
+
+[View Project](crop-type-mapping-india.md){ .md-button }
+</div>
+
+<div class="project-card" markdown>
+![Map of paddy fields by share of water requirement met](../assets/images/karnataka-performance-cover.png)
+
+### [2. Irrigation Performance in Karnataka, India](irrigation-performance-india.md)
+
+*Remote sensing project, Karnataka, 2025*
+
+Uses the crop map to check whether paddy and cotton got enough water, and whether it was shared fairly.
+
+`pyWaPOR` `WaPOR v3` `Python`
+
+[View Project](irrigation-performance-india.md){ .md-button }
+</div>
+
+<div class="project-card" markdown>
+![Map of estimated paddy yield](../assets/images/karnataka-productivity-cover.png)
+
+### [3. Water Productivity in Karnataka, India](irrigation-water-productivity-india.md)
+
+*Remote sensing project, Karnataka, 2025*
+
+Compares crop yield with the water used, and estimates how much more each field could produce.
+
+`pyWaPOR` `WaPOR v3` `Python`
+
+[View Project](irrigation-water-productivity-india.md){ .md-button }
+</div>
+
+<div class="project-card" markdown>
 ![Burn severity map of the Daalo forest](../assets/images/daalo-cover.png)
 
 ### [Daalo Forest Wildfire, 2025](daalo-wildfire-2025.md)
@@ -169,20 +211,6 @@ Mapped burned area and severity with Sentinel-2, and compared the result with ot
 `Sentinel-2` `Earth Engine` `Burn severity`
 
 [View Project](daalo-wildfire-2025.md){ .md-button }
-</div>
-
-<div class="project-card" markdown>
-![Map of paddy rice and cotton fields in the study area](../assets/images/karnataka-cover.png)
-
-### [Crop Type Mapping, Irrigation Performance and Water Productivity in India](irrigation-water-productivity-india.md)
-
-*Remote sensing project, Karnataka, 2025*
-
-Crop type mapping with Random Forest, then water use and yield from satellite data, to find which paddy and cotton fields are short of water.
-
-`Random Forest` `Earth Engine` `Sentinel-1/2` `pyWaPOR`
-
-[View Project](irrigation-water-productivity-india.md){ .md-button }
 </div>
 
 </div>
