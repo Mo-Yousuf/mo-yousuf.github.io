@@ -62,15 +62,15 @@ Where are boreholes likely to give enough water of acceptable quality? Explore t
 </div>
 
 <div class="project-card" markdown>
-![Burn severity map of the Daalo forest](assets/images/daalo-cover.png)
+![Land flooded around Beledweyne in November 2023](assets/images/beledweyne-cover.png)
 
-### [Daalo Forest Wildfire, 2025](projects/daalo-wildfire-2025.md)
+### [Can Free Data Show Where Beledweyne Will Flood?](projects/beledweyne-flood-hazard.md)
 
-*Personal project, Sanaag*
+*Personal project, Somalia, 2026*
 
-Burned area and severity mapped with Sentinel-2, and compared with other satellite products and a field report.
+A flood hazard map built from free global data, and tested against five real floods seen by satellite.
 
-[View Project](projects/daalo-wildfire-2025.md){ .md-button }
+[View Project](projects/beledweyne-flood-hazard.md){ .md-button }
 </div>
 
 <div class="project-card" markdown>
