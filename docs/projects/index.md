@@ -174,13 +174,13 @@ Mapped burned area and severity with Sentinel-2, and compared the result with ot
 <div class="project-card" markdown>
 ![Map of paddy rice and cotton fields in the study area](../assets/images/karnataka-cover.png)
 
-### [Irrigation Performance and Water Productivity in India](irrigation-water-productivity-india.md)
+### [Crop Type Mapping, Irrigation Performance and Water Productivity in India](irrigation-water-productivity-india.md)
 
 *Remote sensing project, Karnataka, 2025*
 
-Crop maps, water use and yield from satellite data, used to find which paddy and cotton fields are short of water.
+Crop type mapping with Random Forest, then water use and yield from satellite data, to find which paddy and cotton fields are short of water.
 
-`pyWaPOR` `WaPOR v3` `Sentinel-2` `QGIS`
+`Random Forest` `Earth Engine` `Sentinel-1/2` `pyWaPOR`
 
 [View Project](irrigation-water-productivity-india.md){ .md-button }
 </div>

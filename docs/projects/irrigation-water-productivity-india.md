@@ -3,7 +3,7 @@ hide:
   - navigation
 ---
 
-# Irrigation Performance and Water Productivity in India
+# Crop Type Mapping, Irrigation Performance and Water Productivity in India
 
 *Remote sensing project, 2025 · Narayanpur Left Bank Canal, Karnataka*
 

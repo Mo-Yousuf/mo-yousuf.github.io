@@ -76,11 +76,11 @@ A flood hazard map built from free global data, and tested against five real flo
 <div class="project-card" markdown>
 ![Map of paddy rice and cotton fields in the study area](assets/images/karnataka-cover.png)
 
-### [Irrigation Performance and Water Productivity in India](projects/irrigation-water-productivity-india.md)
+### [Crop Type Mapping, Irrigation Performance and Water Productivity in India](projects/irrigation-water-productivity-india.md)
 
 *Remote sensing project, Karnataka, 2025*
 
-Which fields are short of water, and which use it best? Satellite maps of paddy and cotton in a canal scheme.
+Crop type mapping with Sentinel-1 and Sentinel-2, then which paddy and cotton fields are short of water and which use it best.
 
 [View Project](projects/irrigation-water-productivity-india.md){ .md-button }
 </div>
