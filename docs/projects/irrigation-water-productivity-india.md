@@ -35,9 +35,13 @@ which fields get too little water and which use it well. Measuring this on the g
 **Which crops grow where?** Paddy rice covered 61% of the area, cotton 23% and red gram (pigeon pea) 10%. Paddy fills the
 north and west, while cotton and red gram are mixed in smaller fields in the centre and east.
 
+I classified the crops in Google Earth Engine, using field points and a script from IHE Delft.
+
 - **Images:** monthly Sentinel-1 radar for July to December 2019, and cloud-free Sentinel-2 images for November and December.
   Radar sees through the monsoon clouds that hide the early season from optical satellites.
-- **Classification:** a Random Forest model in Google Earth Engine, trained on field points, with 30% of the points kept aside for testing
+- **Classification:** a Random Forest model, trained on the field points, with 30% of the points kept aside for testing
+- **Comparison:** my map agrees with IHE Delft's own crop map on 85% of the study area. Most differences are between cotton and
+  red gram. This compares two maps and is not a measure of accuracy.
 - **Use:** the paddy and cotton areas were carried into the next two parts
 
 ## 2. Irrigation Performance
@@ -81,7 +85,7 @@ share of their water requirement.*
 
 ## Data
 
-- **Crop type map:** supplied by IHE Delft
+- **Crop type map:** my own classification of Sentinel-1 and Sentinel-2 images, trained on field points supplied by IHE Delft
 - **Water use and biomass:** 20 m maps from pyWaPOR, the open-source version of FAO's WaPOR model
 - **Rainfall and reference evapotranspiration:** WaPOR v3
 - **Crop coefficients:** FAO
@@ -95,7 +99,8 @@ growth in the same area for October 2023.
 - The same 199-day season was used for both crops, although paddy usually grows for about 150 days and cotton for 185.
   This probably makes the paddy shortage look larger than it was.
 - Some cotton fields show more than 100% of their requirement, which points to waterlogging or errors in the estimates.
-- Errors in the crop map carry through to every result, and its measured accuracy is not reported here.
+- Errors in the crop map carry through to every result. I do not have a saved accuracy figure for my map. For reference, IHE
+  Delft's 2020 map of the whole scheme, made with a similar method, reached 86% (Karimi and Pareeth, 2020).
 
 ## Why It Matters for Somalia
 
