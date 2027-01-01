@@ -158,13 +158,17 @@ Mapped burned area and severity with Sentinel-2, and compared the result with ot
 </div>
 
 <div class="project-card" markdown>
-### Irrigation Water Productivity in India
+![Map of paddy rice and cotton fields in the study area](../assets/images/karnataka-cover.png)
 
-*MSc coursework, IHE Delft*
+### [Irrigation Performance and Water Productivity in India](irrigation-water-productivity-india.md)
 
-Monthly maps of water consumption, root-zone soil moisture and net primary production in the Narayanpur Left Bank Canal command area, linking water availability along the canal to crop productivity.
+*Remote sensing project, Karnataka, 2025*
 
-`pyWaPOR` `WaPOR v3` `Sentinel-2` `CHIRPS`
+Crop maps, water use and yield from satellite data, used to find which paddy and cotton fields are short of water.
+
+`pyWaPOR` `WaPOR v3` `Sentinel-2` `QGIS`
+
+[View Project](irrigation-water-productivity-india.md){ .md-button }
 </div>
 
 </div>

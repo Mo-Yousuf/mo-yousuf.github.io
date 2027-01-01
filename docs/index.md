@@ -74,15 +74,15 @@ Burned area and severity mapped with Sentinel-2, and compared with other satelli
 </div>
 
 <div class="project-card" markdown>
-![District map of air temperature in Somaliland](assets/images/somaliland-temperature-districts-cover.png)
+![Map of paddy rice and cotton fields in the study area](assets/images/karnataka-cover.png)
 
-### [Temperature in Somaliland](projects/somaliland-temperature.md)
+### [Irrigation Performance and Water Productivity in India](projects/irrigation-water-productivity-india.md)
 
-*Personal project*
+*Remote sensing project, Karnataka, 2025*
 
-National temperature maps for 2024, and a warming trend of about 0.25 °C per decade in Hargeisa since 2000.
+Which fields are short of water, and which use it best? Satellite maps of paddy and cotton in a canal scheme.
 
-[View Project](projects/somaliland-temperature.md){ .md-button }
+[View Project](projects/irrigation-water-productivity-india.md){ .md-button }
 </div>
 
 </div>
