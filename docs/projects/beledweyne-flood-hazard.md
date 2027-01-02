@@ -94,8 +94,8 @@ map gives built-up land a higher score. The hazard map alone placed 82% of them 
 
 ## Related
 
-[Flood Watch on the Juba and Shabelle](juba-shabelle-flood-watch.md) shows daily river levels at Belet Weyne and four
-other gauges.
+[The Juba and Shabelle: Catchments and Floods](juba-shabelle-flood-watch.md) maps the land upstream of the town, and shows
+daily river levels at Belet Weyne and four other gauges.
 
 ## Tools
 

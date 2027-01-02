@@ -66,15 +66,15 @@ A national 30 m map of where boreholes are likely to give enough water of accept
 </div>
 
 <div class="project-card" markdown>
-![Water level of the Shabelle at Belet Weyne in 2025 and 2026 against the long-term record](../assets/images/juba-shabelle-cover.png)
+![Map of the Juba and Shabelle river basins](../assets/images/juba-shabelle-basins-cover.jpg)
 
-### [Flood Watch on the Juba and Shabelle](juba-shabelle-flood-watch.md)
+### [The Juba and Shabelle: Catchments and Floods](juba-shabelle-flood-watch.md)
 
 *Personal project, Somalia, 2026*
 
-Daily water levels at five river gauges, compared with the long-term record and flood-risk levels in an interactive chart.
+Maps of the land that feeds Somalia's two main rivers, and an interactive chart of water levels at five FAO SWALIM gauges.
 
-`Python` `Pandas` `JavaScript` `SWALIM`
+`ArcGIS Pro` `Python` `JavaScript` `SWALIM`
 
 [View Project](juba-shabelle-flood-watch.md){ .md-button }
 </div>
